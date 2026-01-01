@@ -11,7 +11,7 @@
   "dependencies": {
     "crossfilter2": "^1.4.7",
     "dc": "git+https://github.com/kum-deepak/dc.js.git#module-sample",
-    "http-server": "^0.11.1",
+    "http-server": "^0.11.2",
     "rollup": "^1.26.0",
     "rollup-plugin-commonjs": "^10.1.0",
     "rollup-plugin-node-resolve": "^5.2.0",
